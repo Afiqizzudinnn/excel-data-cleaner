@@ -80,7 +80,7 @@ Then open http://localhost:8000. Internet is needed once to load the fonts and S
 
 ## About
 
-Built by **Ahmad Afiq Izzudin**, Business Process & Automation Analyst. I designed the process and the cleaning rules, and used AI assistance to write the code faster.
+Built by **Ahmad Afiq Izzudin**, Business Process & Automation Analyst. I designed the process and the cleaning rules.
 
 [LinkedIn](https://www.linkedin.com/in/afiq-izzudin-27aaa936b) · Part of my Office Toolkit, together with the [Excel Report Merger](https://github.com/Afiqizzudinnn/excel-report-merger) and the [Automation ROI Calculator](https://github.com/Afiqizzudinnn/automation-roi-calculator).
 
